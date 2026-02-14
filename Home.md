@@ -1,1 +1,1 @@
-Welcome to the IndexAdresat wiki!
+Всех приветствую
